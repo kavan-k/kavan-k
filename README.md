@@ -18,7 +18,7 @@
   <a href="https://kaggle.com/kavankumareshan" target="_blank">
     <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/>
   </a>
-  <a href="https://www.youtube.com/c/@kavankumareshan" target="_blank">
+  <a href="https://www.youtube.com/@kavankumareshan" target="_blank">
     <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
   </a>
 </p>
