@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Kavan Kumareshan 👋</h1>
+<h1 align="center">What Up Doe?, I'm Kavan Kumareshan 👋</h1>
 
 <p align="center">
   <em>M.S. in Artificial Intelligence @ University of Michigan-Dearborn</em><br/>
